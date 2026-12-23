@@ -40,7 +40,7 @@ def main():
                 if shot.collides_with(sprite):
                     log_event("asteroid_shot")
                     shot.kill()
-                    sprite.kill()
+                    sprite.split()
         for sprite in drawable:
             sprite.draw(screen)
         pygame.display.flip()
