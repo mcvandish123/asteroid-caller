@@ -2,6 +2,10 @@
 
 A small arcade-style space shooter built with Python and [pygame](https://www.pygame.org/). You pilot a triangular ship in the middle of the screen while asteroids drift in from the edges. Shoot them to break them into smaller pieces, and don't let one touch you.
 
+## Demo
+
+https://github.com/user-attachments/assets/cebd8b67-74b9-478d-984e-f61c41195f5d
+
 ## Requirements
 
 - Python 3.13 or newer (pinned in `.python-version`)
